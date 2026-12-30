@@ -3,35 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sanjay Kumar Tummala | Network Engineering &amp; NOC Support</title>
+<title>MainPortfolio · Sanjay Kumar Tummala | Network Engineering &amp; NOC Support</title>
 <meta name="description" content="Explore Sanjay Kumar Tummala’s networking simulations, DHCP lab evidence, data dashboards, security labs and experience in Hyderabad, India.">
 <link rel="canonical" href="https://sanjaykumar2607.github.io/">
 <meta property="og:image" content="https://sanjaykumar2607.github.io/assets/switches.webp">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/switches.webp" as="image">
-<link rel="stylesheet" href="portfolio.css?v=2">
+<link rel="stylesheet" href="portfolio.css?v=motion1">
 <script>
 if (/^#(home|about|skills|projects|labs|experience|courses|contact)$/.test(location.hash))
   location.replace('/networkportfolio/' + location.search + location.hash);
 </script>
-<script defer src="content.js"></script>
-<script defer src="portfolio.js"></script>
+<script defer src="content.js?v=3"></script>
+<script defer src="portfolio.js?v=3"></script>
+<script defer src="motion.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="#top" aria-label="Sanjay Kumar Tummala home"><img width="36" height="36" src="assets/mark.svg" alt="">SKT</a>
+<a class="brand" href="#top" aria-label="Sanjay Kumar Tummala home"><img width="36" height="36" src="assets/mark.svg" alt="">MainPortfolio</a>
 <nav id="menu" aria-label="Main"><a href="#top">Overview</a><a href="#work">Work</a><a href="#journey">Experience</a><a href="#training">Skills</a><a href="#connect">Contact</a></nav>
 <a class="btn dark" id="resume">Résumé ↗</a>
 <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Toggle navigation">☰</button>
 </div></header>
 <main id="main">
-<section class="wrap hero">
+<div class="stage"><section class="wrap hero">
 <div id="intro"><h1>Sanjay Kumar Tummala</h1><p>Network engineering and NOC support · Hyderabad, India</p>
 <a href="/networkportfolio/">Networking</a> · <a href="/DataScience/">Data Science</a> · <a href="/CyberSecurity/">Cybersecurity</a> · <a href="mailto:sanjaykumartummala@gmail.com">Email</a></div>
-<img class="machine" src="assets/switches.webp" width="1402" height="1122" fetchpriority="high" alt="Illustration of stacked network switches with blue Ethernet cables">
-</section>
+<div class="scene">
+<div class="deck" aria-hidden="true">
+ <div class="float rear"><div class="plate topology">
+ <div class="caption"><strong>Network topology</strong><span>OSPF</span></div>
+ <svg class="wiring" viewBox="0 0 360 145">
+ <defs><g id="router"><ellipse rx="21" ry="21" fill="#064838"/><path stroke="#caff9f" fill="none" stroke-width="2" d="M-11-8h7l-7 7m7-7v7M11 8H4l7-7M4 8V1M4-1l7-7m-7 0h7v7M-4 1l-7 7m7 0h-7V1"/></g>
+ <path id="routes" d="M0 84H66L172 36H273L359 77M66 84l105 42 102-90M172 36v90"/></defs>
+ <use href="#routes" fill="none" stroke="#286d4077" stroke-width="2"/>
+ <use class="flow" href="#routes" fill="none" stroke="white" stroke-width="3" stroke-dasharray="9 60"/>
+ <use href="#router" x="66" y="84"/><use href="#router" x="172" y="36"/><use href="#router" x="273" y="36"/><use href="#router" x="171" y="126"/>
+ </svg>
+ </div></div>
+ <div class="float front"><div class="plate trace">
+ <div class="caption"><strong>Packet trace</strong><span>DHCP</span></div>
+ <div class="exchange"><div>Client</div><div>Server</div></div>
+ <div class="packets"><span>Discover</span><span>Offer</span><span>Request</span><span>ACK</span></div>
+ </div></div>
+</div>
+<button id="motion" type="button" aria-label="Pause motion" title="Pause motion" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke="currentColor" stroke-width="3"/></svg></button>
+</div>
+</section></div>
 <div class="tint"><section class="wrap block" id="work"><small>Portfolio</small><h2>Selected work</h2><div class="cards"></div></section></div>
 <section class="wrap block split" id="case"></section>
 <div class="tint"><section class="wrap block split" id="journey"><div><small>Background</small><h2>Experience &amp; education</h2></div><div id="timeline"></div></section></div>

@@ -13,19 +13,19 @@ window.portfolio = {
   // Each area has an icon, title, site, overview, skills and direct links.
   work: [
     {
-      icon: "network", title: "Networking", site: "/networkportfolio/",
-      summary: "10 simulations and 12 lab exercises. I compared OSPF next hops after a link failure and checked gateway failover with HSRP and VRRP.",
+      metric: 10, unit: "simulations", icon: "network", title: "Networking", site: "/networkportfolio/",
+      summary: "Across 12 lab exercises, I compared OSPF next hops after a link failure and checked gateway failover with HSRP and VRRP.",
       skills: ["Cisco IOS", "GNS3", "Packet Tracer", "Wireshark"],
       links: [["Network simulations", "/networkportfolio/#projects"], ["Lab exercises", "/networkportfolio/#labs"]]
     },
     {
-      icon: "data", title: "Data Science", site: "/DataScience/",
-      summary: "I analyzed 17,436 NYC service requests in CityPulse and grouped 4,338 retail customers by purchase behavior in RetailLens.",
+      metric: 17436, unit: "NYC requests", icon: "data", title: "Data Science", site: "/DataScience/",
+      summary: "I studied closure times in CityPulse and grouped 4,338 retail customers by purchase behavior in RetailLens.",
       skills: ["Python", "SQL", "Power BI", "DAX"],
       links: [["CityPulse dashboard", "/DataScience/CityPulse/dashboard/"], ["RetailLens dashboard", "/DataScience/RetailLens/"]]
     },
     {
-      icon: "shield", title: "Cybersecurity", site: "/CyberSecurity/",
+      metric: 2, unit: "monitoring projects", icon: "shield", title: "Cybersecurity", site: "/CyberSecurity/",
       summary: "I examined DHCP and ARP traffic in Wireshark and followed parent and child processes in Windows event logs.",
       skills: ["Sysmon", "Splunk", "Event Viewer", "Wireshark"],
       links: [["Monitoring labs", "/CyberSecurity/#practice"], ["Community work", "/CyberSecurity/#community"]]
@@ -33,7 +33,7 @@ window.portfolio = {
   ],
   caseStudy: {
     title: "Did the client get the right IP address?",
-    description: "In a simulated network, I checked the same DHCP lease from three perspectives. A router can show an available pool even when a client never receives a reply.",
+    description: "In a simulated network, I checked DHCP from three perspectives. A router can show an available pool even when a client never receives a reply.",
     steps: [
       ["Inspect the router", "I checked the IOS pool and its two active leases.", "DHCP pool", "https://drive.google.com/file/d/1Cde8Lesw78p_HPGM_8ic9cYSiSKgFWD5/view"],
       ["Follow the client", "I traced Discover, Offer, Request and Acknowledge in order.", "Client exchange", "https://drive.google.com/file/d/1D3qXkZ38uh5bfpdiz908MsJ3nYE_e0OZ/view"],

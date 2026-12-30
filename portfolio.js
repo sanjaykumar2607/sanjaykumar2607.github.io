@@ -22,13 +22,14 @@ $('#resume').href=p.resume;
 $('#resume').innerHTML='Résumé '+icon('arrow');
 $('#intro').innerHTML=`
   <div class="meta"><span><i></i>${escape(p.status)}</span><span>${icon('pin')}${escape(p.location)}</span></div>
-  <h1>${escape(p.name)}<br>${escape(p.surname)}<b>.</b></h1>
+  <h1><span>${escape(p.name)}</span><br><span>${escape(p.surname)}<b>.</b></span></h1>
   <h3>${escape(p.role)}</h3>
   <p>${escape(p.intro)}</p>
   <div class="actions">${link('Explore work','#work','down','btn primary')}<a class="btn" href="mailto:${escape(p.email)}">${icon('mail')}Email me</a></div>
   <div class="socials">${socials}</div>`;
 $('.cards').innerHTML=p.work.map(w=>`<article>
   <a class="area" href="${escape(w.site)}"><span>${icon(w.icon)}</span>${icon('arrow')}<h3>${escape(w.title)}</h3></a>
+  ${w.metric ? `<div class="metric"><strong data-count="${Number(w.metric)}">${Number(w.metric).toLocaleString("en-US")}</strong> ${escape(w.unit)}</div>` : ""}
   <p>${escape(w.summary)}</p><div class="tags">${w.skills.map(x=>'<span>'+escape(x)+'</span>').join('')}</div>
   <div class="deep">${w.links.map(([name,url])=>link(name,url)).join('')}</div></article>`).join('');
 const study=p.caseStudy;
