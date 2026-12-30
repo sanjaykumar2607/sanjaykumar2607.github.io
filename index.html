@@ -1,19 +1,106 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sanjay Kumar Tummala · Network Portfolio</title>
-  <link rel="canonical" href="https://sanjaykumar2607.github.io/networkportfolio/">
-  <script>
-    const destination = new URL('/networkportfolio/', location.origin);
-    destination.search = location.search;
-    destination.hash = location.hash;
-    location.replace(destination.href);
-  </script>
-  <noscript><meta http-equiv="refresh" content="0; url=https://sanjaykumar2607.github.io/networkportfolio/"></noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanjay Kumar Tummala | Network Engineering & NOC Support</title>
+<meta name="description" content="I’m a Computer Science graduate in Hyderabad looking for my first network engineering or NOC role. I use Cisco IOS and Wireshark to trace connectivity problems from the client to the router.">
+<link rel="stylesheet" href="portfolio.css">
+<script>
+if (/^#(home|about|skills|projects|labs|experience|courses|contact)$/.test(location.hash))
+  location.replace('/networkportfolio/' + location.search + location.hash);
+</script>
 </head>
 <body>
-  <p><a href="https://sanjaykumar2607.github.io/networkportfolio/">Open Sanjay Kumar Tummala’s network portfolio</a></p>
-</body>
-</html>
+<header><a class="brand" href="index.html">SKT / Portfolio</a>
+<nav aria-label="Portfolio"><a aria-current="page" href="index.html">Overview</a>
+<a href="https://sanjaykumar2607.github.io/networkportfolio/">Networking</a>
+<a href="data-science.html">Data Science</a>
+<a href="cybersecurity.html">Cybersecurity</a></nav></header>
+<main>
+<div class="hero"><section>
+<div><small>Network Engineering · NOC Support</small>
+<h1>Sanjay Kumar Tummala</h1>
+<p>I’m a Computer Science graduate in Hyderabad looking for my first network engineering or NOC role. I use Cisco IOS and Wireshark to trace connectivity problems from the client to the router.</p>
+<div class="links"><a class="button" href="https://sanjaykumar2607.github.io/networkportfolio/">Explore networking →</a><a href="https://drive.google.com/file/d/1HjS7RgU5bsmbgRA_WjlezK-vCQRtqi5F/view">Résumé</a><a href="https://github.com/sanjaykumar2607">GitHub</a></div></div>
+<svg viewBox="0 0 420 320" role="img" aria-label="Illustrative network topology connecting two clients through a switch and two routers">
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#518476"/></pattern></defs>
+<rect width="420" height="320" fill="url(#dots)"/>
+<g stroke="#bafa79" stroke-width="2" fill="#132e2b"><path d="M103 70H317L210 159Z M210 159L103 254M210 159L317 254" fill="none"/>
+<circle cx="103" cy="70" r="32"/><rect x="68" y="232" width="70" height="42" rx="4"/><circle cx="317" cy="70" r="32"/><rect x="282" y="232" width="70" height="42" rx="4"/>
+<rect x="164" y="138" width="92" height="42" rx="4"/></g>
+<g fill="white" font-family="monospace" font-size="16" text-anchor="middle"><text x="103" y="76">R1</text><text x="317" y="76">R2</text><text x="210" y="165">SW1</text><text x="103" y="259">PC1</text><text x="317" y="259">PC2</text></g></svg>
+</section></div>
+<section id="work">
+<h2>Selected work</h2>
+<div class="grid">
+<article>
+<small>01 / Networking</small>
+<h3>Routing &amp; failover</h3>
+<p>I built 10 simulations in GNS3 and Packet Tracer. In a multi-area OSPF lab, I took a link down and compared next hops after convergence.</p>
+<div class="links"><a href="https://sanjaykumar2607.github.io/networkportfolio/#projects">Simulations</a> <a href="https://sanjaykumar2607.github.io/networkportfolio/#labs">Lab exercises</a></div>
+</article>
+<article>
+<small>02 / Data science</small>
+<h3>Service requests &amp; sales</h3>
+<p>I used Python, SQL and Power BI to study 17,436 NYC service requests and segment 4,338 identified retail customers.</p>
+<div class="links"><a href="data-science.html">Dashboards &amp; research</a></div>
+</article>
+<article>
+<small>03 / Cybersecurity</small>
+<h3>Traffic &amp; event analysis</h3>
+<p>I followed DHCP and ARP traffic in Wireshark and practised tracing Windows process activity with Sysmon and Splunk.</p>
+<div class="links"><a href="cybersecurity.html">Security labs</a></div>
+</article>
+</div>
+</section>
+<section id="background">
+<h2>Education &amp; experience</h2>
+<div class="grid">
+<article>
+<small>Jan – Feb 2026 / Volunteer</small>
+<h3>WingCode Partner / CyberHelps</h3>
+<p>I explained cybercrime reporting procedures, supported awareness sessions and researched suspected impersonation using public information.</p>
+<div class="links"><a href="cybersecurity.html#practice">Security practice</a></div>
+</article>
+<article>
+<small>Oct 2025 / Training</small>
+<h3>Tungabhadra Networks</h3>
+<p>During 45 days of hands-on training, I configured simulated networks and practised routing and switching in GNS3. I also completed CCNA training.</p>
+<div class="links"><a href="https://sanjaykumar2607.github.io/networkportfolio/#courses">Training &amp; credentials</a></div>
+</article>
+<article>
+<small>Dec 2024 / B.Tech</small>
+<h3>Amrita Vishwa Vidyapeetham</h3>
+<p>Computer Science and Engineering, Chennai. My academic projects cover news classification and deepfake image detection.</p>
+<div class="links"><a href="data-science.html#research">Academic projects</a></div>
+</article>
+</div>
+</section>
+<section id="evidence">
+<h2>Inside a DHCP lab</h2>
+<div class="grid">
+<article>
+<small>01 / Router</small>
+<h3>Check the pool</h3>
+<p>I checked the IOS pool for leased addresses before comparing the client and router views.</p>
+<div class="links"><a href="https://drive.google.com/file/d/1Cde8Lesw78p_HPGM_8ic9cYSiSKgFWD5/view">Pool screenshot</a></div>
+</article>
+<article>
+<small>02 / Client</small>
+<h3>Follow the exchange</h3>
+<p>I traced Discover, Offer, Request and Acknowledge in order to confirm the client received a lease.</p>
+<div class="links"><a href="https://drive.google.com/file/d/1D3qXkZ38uh5bfpdiz908MsJ3nYE_e0OZ/view">Client screenshot</a></div>
+</article>
+<article>
+<small>03 / Packet capture</small>
+<h3>Match the address</h3>
+<p>I compared the address in the acknowledgement with the router binding table.</p>
+<div class="links"><a href="https://drive.google.com/file/d/1FyWgMwZedPPPdmQggKqFQuul-GDV3fG2/view">Packet details</a></div>
+</article>
+</div>
+</section>
+</main>
+<footer><strong>Sanjay Kumar Tummala · Hyderabad, India</strong>
+<div class="links"><a href="mailto:sanjaykumartummala@gmail.com">Email Sanjay</a><a href="https://www.linkedin.com/in/sanjaykumarcs/">LinkedIn</a><a href="https://drive.google.com/file/d/1HjS7RgU5bsmbgRA_WjlezK-vCQRtqi5F/view">Résumé</a></div></footer>
+</body></html>
