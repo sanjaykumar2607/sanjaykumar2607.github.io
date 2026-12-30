@@ -1,19 +1,28 @@
 # MainPortfolio · Sanjay Kumar Tummala
 
-[Overview](https://sanjaykumar2607.github.io/) · [Networking](https://sanjaykumar2607.github.io/networkportfolio/) · [Data Science](https://sanjaykumar2607.github.io/DataScience/) · [Cybersecurity](https://sanjaykumar2607.github.io/CyberSecurity/)
+[Live portfolio](https://sanjaykumar2607.github.io/) · [Edit portfolio content](https://github.com/sanjaykumar2607/sanjaykumar2607.github.io/edit/main/content.js) · [Deployment status](https://github.com/sanjaykumar2607/sanjaykumar2607.github.io/actions)
 
 ## Update the site
 
-| What to update | Edit on GitHub |
+Open **Edit portfolio content**, change the text between quotes, and commit to `main`. GitHub Pages publishes the update automatically. Refresh the live page after deployment.
+
+| Update | Field in content.js |
 | --- | --- |
-| Introduction, selected work, education and experience | [Overview](https://github.com/sanjaykumar2607/sanjaykumar2607.github.io/edit/main/index.html) |
-| Analytics dashboards and academic projects | [Data Science](https://github.com/sanjaykumar2607/DataScience/edit/main/index.html) |
-| Security labs and volunteer work | [Cybersecurity](https://github.com/sanjaykumar2607/CyberSecurity/edit/main/index.html) |
-| Simulations, training and credentials | [Networking source](https://github.com/sanjaykumar2607/networkportfolio#where-to-make-changes) |
-| Colors, spacing and responsive layout | [Shared stylesheet](https://github.com/sanjaykumar2607/sanjaykumar2607.github.io/edit/main/portfolio.css) |
+| Availability, role, city and introduction | status, role, location, intro |
+| Résumé, contact and social links | resume, email, linkedin, github |
+| Work cards, skills and project links | work |
+| DHCP walkthrough and evidence | caseStudy |
+| Experience or degree | background, newest first |
+| Technical skills and training | skills, courses |
 
-To add a project, copy one complete `<article>…</article>` block within the relevant grid. Replace its label, heading, summary and links. For a featured project, update the overview as well. Contact links appear in each page. Keep the [profile README](https://github.com/sanjaykumar2607/sanjaykumar2607/edit/main/README.md) in sync when changing contact details.
+For a new dashboard, add a pair such as `["Project title", "/DataScience/Project/"]` to the Data Science links list. Separate entries with commas. For a new job, copy the first background row and replace its four values. Keep the file free of confidential material. Check that evidence links open while signed out.
 
-Open `index.html` locally to preview. No packages or build step required. After committing to main, check the live site on a phone and desktop. Verify external evidence links while signed out.
+The page title, search description, social preview and basic fallback live in `index.html`. If your name or target role changes, update that metadata too. Presentation is in `portfolio.css` and rendering is in `portfolio.js`. No dependencies or build step are required. Preview with a local static server, for example `python -m http.server 8000 --bind 127.0.0.1`. Links starting with / point to separately hosted sites on the live domain.
 
-The earlier /networking/ and /network-portfolio/ paths still forward to /networkportfolio/. The root page forwards previous networking section anchors such as /#labs and /#courses. Keep these routes when updating the site.
+## Related sites
+
+[Networking](https://sanjaykumar2607.github.io/networkportfolio/) · [Data Science](https://sanjaykumar2607.github.io/DataScience/) · [Cybersecurity](https://sanjaykumar2607.github.io/CyberSecurity/)
+
+This repository serves the main page and legacy redirects. Keep the CityPulse, RetailLens, networking and network-portfolio directories, the two previous specialist HTML paths and the original networking hash redirects intact. Changes here do not edit the specialist repositories.
+
+The switch artwork is an AI-generated illustration. The DHCP walkthrough links to separate lab screenshots. Font licenses are included in [assets/fonts](assets/fonts/).
